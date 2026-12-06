@@ -1,0 +1,20 @@
+[
+  {
+    "name": "supported",
+    "reference": "Customers may cancel a subscription within 14 days for a full refund.",
+    "answer": "Customers may cancel a subscription within 14 days for a full refund.",
+    "expected": "SUPPORTED"
+  },
+  {
+    "name": "unsupported",
+    "reference": "Refunds are processed within 10 business days after approval.",
+    "answer": "Premium accounts receive quarterly account reviews.",
+    "expected": "UNSUPPORTED"
+  },
+  {
+    "name": "partially supported",
+    "reference": "Employees may carry over up to 5 unused leave days with manager approval.",
+    "answer": "Employees may carry over unused leave.",
+    "expected": "PARTIALLY_SUPPORTED"
+  }
+]
