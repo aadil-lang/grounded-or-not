@@ -1,0 +1,62 @@
+[
+  {
+    "id": "EVAL-01",
+    "scenario": "Directly supported claim",
+    "answer": "Employees may carry over up to 5 unused vacation days with written manager approval by December 15.",
+    "expected_verdicts": ["SUPPORTED"]
+  },
+  {
+    "id": "EVAL-02",
+    "scenario": "Paraphrased supported claim",
+    "answer": "Full-time staff may use 15 paid vacation days each calendar year.",
+    "expected_verdicts": ["SUPPORTED"]
+  },
+  {
+    "id": "EVAL-03",
+    "scenario": "Completely unsupported claim with limited topical overlap",
+    "answer": "Employees may access confidential payroll, tax, or medical systems.",
+    "expected_verdicts": ["UNSUPPORTED"]
+  },
+  {
+    "id": "EVAL-04",
+    "scenario": "Partially supported claim omitting limit and approval",
+    "answer": "Employees may carry over unused vacation days.",
+    "expected_verdicts": ["PARTIALLY_SUPPORTED"]
+  },
+  {
+    "id": "EVAL-05",
+    "scenario": "Incorrect numerical carryover limit",
+    "answer": "Employees may carry over up to 8 unused vacation days with written manager approval by December 15.",
+    "expected_verdicts": ["UNSUPPORTED"]
+  },
+  {
+    "id": "EVAL-06",
+    "scenario": "Negation mismatch about customer data",
+    "answer": "Company customer data must be stored on personal devices.",
+    "expected_verdicts": ["UNSUPPORTED"]
+  },
+  {
+    "id": "EVAL-07",
+    "scenario": "Missing remote-work approval condition",
+    "answer": "Employees may work remotely up to 2 days per week.",
+    "expected_verdicts": ["PARTIALLY_SUPPORTED"]
+  },
+  {
+    "id": "EVAL-08",
+    "scenario": "Explicit contradiction of carryover approval requirement",
+    "answer": "Employees may carry over up to 5 unused vacation days without written manager approval by December 15.",
+    "expected_verdicts": ["UNSUPPORTED"]
+  },
+  {
+    "id": "EVAL-09",
+    "scenario": "Unrelated cafeteria claim",
+    "answer": "The cafeteria serves lunch at noon on Fridays.",
+    "expected_verdicts": ["UNSUPPORTED"]
+  },
+  {
+    "id": "EVAL-10",
+    "scenario": "Multiple claims with mixed support",
+    "answer": "Full-time employees may use 15 paid vacation days per calendar year. Employees may work remotely up to 2 days per week. The cafeteria is open until midnight.",
+    "expected_verdicts": ["SUPPORTED", "PARTIALLY_SUPPORTED", "UNSUPPORTED"]
+  }
+]
